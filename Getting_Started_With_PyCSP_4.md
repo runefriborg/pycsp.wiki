@@ -1,8 +1,5 @@
 # A Scalable Webserver #
 
-Contents:
-
-
 ## Answer request on port 8080 ##
 
 ```

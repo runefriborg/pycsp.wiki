@@ -14,9 +14,6 @@ Requirements:
   * pycsp.parallel - Works with the entire Python 2.x string, but needs the multiprocessing module for supporting OS processes ([multiprocessing](http://docs.python.org/library/multiprocessing.html) module available in Python 2.6+).
   * pycsp.greenlets - Requires the [greenlet](http://pypi.python.org/pypi/greenlet) module
 
-# Contents #
-
-
 
 # Installing #
 
