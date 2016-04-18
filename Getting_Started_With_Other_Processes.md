@@ -88,4 +88,4 @@ print("Result: %f" % ((cin()+cin())/2) )
 pycsp.shutdown()
 ```
 
-See [Remote connections](Getting_Started_With_Parallel.md) for more information on how to connect remote processes using PyCSP channels.
+See [Remote connections](Getting_Started_With_Parallel) for more information on how to connect remote processes using PyCSP channels.
