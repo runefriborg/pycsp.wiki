@@ -7,7 +7,7 @@ Bug reports and suggestions for new features are most welcome.
 ( Updated 2016-04-18 )
 Working on PyCSP 0.9.2
 
-Python 3.x support has been added. Final fixes are still needed before a final release.
+Python 3.x support has been added. Final fixes are still needed before a release.
 
 The documentation on this website is updated to focus on the latest stable release 0.9.0 PyCSP version.
 
