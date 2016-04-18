@@ -56,7 +56,7 @@ Documentation on all parts of PyCSP: [Reference documentation](PyCSP_0_9_0_Refer
 
 Example:
 
-<img src='http://pycsp.googlecode.com/files/animate_sink.gif' width='250'>
+<img src='http://pycsp.googlecode.com/files/animate_sink.gif' width='250' height='250' align='right'>
 
 <pre><code>import sys<br>
 from pycsp.parallel import *<br>
