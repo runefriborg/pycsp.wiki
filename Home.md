@@ -4,19 +4,12 @@ It was started in 2006 and is still under active development.
 Bug reports and suggestions for new features are most welcome.
 
 # News #
-( Updated 2013-02-14 )
-Released PyCSP 0.9.0
+( Updated 2016-04-18 )
+Working on PyCSP 0.9.2
 
-( Updated 2013-02-13 )
-Found a design flaw in AltSelect, which means that AltSelect does not guarantee priority when affected by network and scheduling latencies. A new PriSelect have been added which is slightly slower but does guarantee priority and thus should be used whenever the SkipGuard is needed.
+Python 3.x support has been added. Final fixes are still needed before a final release.
 
-( Updated 2013-01-21 )
-Windows support has now been tested and should work, with a few differences when using @multiprocess. Getting closer to a release. Still a few minor tweaks and bugs left. Please use the latest version from svn. See below for instructions.
-
-( Updated 2012-12-13 )
-We are finally very close to releasing a new 0.9.0 version, which will provide a long list of new features. The project is considered stable on linux or MacOSX and we recommend that downloads are retrieved by fetching the latest trunk version using svn. Currently windows is not supported. We recommend using CPython 2.7.
-
-The documentation on this website is updated to focus on the 0.9.0 PyCSP version.
+The documentation on this website is updated to focus on the latest stable release 0.9.0 PyCSP version.
 
 ```
 wget http://pycsp.googlecode.com/files/pycsp-complete-0.9.0.tar.gz
@@ -65,27 +58,27 @@ Example:
 
 <img src='http://pycsp.googlecode.com/files/animate_sink.gif' align='right' width='300' height='300'>
 
-<pre><code>import sys<br>
-from pycsp.parallel import *<br>
-<br>
-@process<br>
-def source(chan_out):<br>
-    for i in range(10):<br>
-        chan_out("Hello world (%d)\n" % (i))<br>
-    retire(chan_out)<br>
-    <br>
-@process<br>
-def sink(chan_in):<br>
-    while True:<br>
-        sys.stdout.write(chan_in())<br>
-<br>
-chan = Channel()<br>
-Parallel(<br>
-    5 * source(-chan),<br>
-    5 * sink(+chan)<br>
-)<br>
-<br>
-shutdown()<br>
+<pre><code>import sys<br>
+from pycsp.parallel import *<br>
+<br>
+@process<br>
+def source(chan_out):<br>
+    for i in range(10):<br>
+        chan_out("Hello world (%d)\n" % (i))<br>
+    retire(chan_out)<br>
+    <br>
+@process<br>
+def sink(chan_in):<br>
+    while True:<br>
+        sys.stdout.write(chan_in())<br>
+<br>
+chan = Channel()<br>
+Parallel(<br>
+    5 * source(-chan),<br>
+    5 * sink(+chan)<br>
+)<br>
+<br>
+shutdown()<br>
 </code></pre>
 
 
