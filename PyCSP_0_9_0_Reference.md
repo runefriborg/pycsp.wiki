@@ -1,6 +1,6 @@
 
-# <pre>Process</pre> #
-## <pre>@process</pre> ##
+# Process #
+## @process ##
 <pre>
 Help on function process in module pycsp.parallel.process:<br>
 <br>
