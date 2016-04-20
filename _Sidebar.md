@@ -9,4 +9,4 @@ Tutorials:
   * [Distributed Channels](Getting_Started_With_Parallel)
   * [Some Syntactic Sugar](Getting_Started_With_Syntactic_Sugar)
 
-[Reference documentation](PyCSP_0_9_0_Reference)
+[Reference documentation](PyCSP_0_9_2_Reference)
