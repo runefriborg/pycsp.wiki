@@ -4,17 +4,16 @@ It was started in 2006 and is still under active development.
 Bug reports and suggestions for new features are most welcome.
 
 # News #
-( Updated 2016-04-18 )
-Working on PyCSP 0.9.2
+2016-04-20
 
-Python 3.x support has been added. Final fixes are still needed before a release.
+Released PyCSP v0.9.2 with support for Python 3.x. Download the stable release [here](https://github.com/runefriborg/pycsp/releases).
 
-The documentation on this website is updated to focus on the latest stable release 0.9.0 PyCSP version.
+The documentation on this website is updated to focus on the latest stable release 0.9.2 PyCSP version.
 
 ```
-wget http://pycsp.googlecode.com/files/pycsp-complete-0.9.0.tar.gz
-tar -zxf pycsp-complete-0.9.0.tar.gz
-cd pycsp-0.9.0
+wget https://github.com/runefriborg/pycsp/archive/v0.9.2.tar.gz
+tar -zxf v0.9.2.tar.gz
+cd pycsp-0.9.2
 sudo python setup.py install
 ```
 
@@ -35,8 +34,7 @@ sudo python setup.py install
 
 # Project Plan #
   * Add visualisation of tracing information for hosts, when using distributed communication
-  * Add Python3 support
-  * Add ssh\_process, qsub\_process (PBS) and grid\_process process types
+  * Release the prototyped implementation from the "Scaling PyCSP" paper.
 
 # Getting Started #
 
@@ -52,7 +50,7 @@ The best way to get started on PyCSP is through the tutorials:
   * [Distributed Channels](Getting_Started_With_Parallel)
   * [Some Syntactic Sugar](Getting_Started_With_Syntactic_Sugar)
 
-Documentation on all parts of PyCSP: [Reference documentation](PyCSP_0_9_0_Reference)
+Documentation on all parts of PyCSP: [Reference documentation](PyCSP_0_9_2_Reference)
 
 Example:
 
@@ -83,6 +81,8 @@ shutdown()<br>
 
 
 <h1>Related publications</h1>
+
+<ul><li>Friborg, Rune Møllegaard ; Bjørndalen, John Markus ; Vinter, Brian. <i><a href='http://www.wotug.org/papers/CPA-2013/Friborg13/Friborg13.pdf'>Scaling PyCSP</a></i>. Communicating Process Architectures 2013 : WoTUG-35, Proceedings of the 35st WoTUG Technical Meeting (CPA-13). Edinburgh, Scotland.</li></ul>
 
 <ul><li>Friborg, Rune Møllegaard ; Vinter, Brian. <i><a href='http://www.wotug.org/papers/CPA-2011/FriborgVinter11/FriborgVinter11.pdf'>Verification of a Dynamic Channel Model using the SPIN Model Checker</a></i>. Communicating Process Architectures 2011 : WoTUG-33, Proceedings of the 33st WoTUG Technical Meeting (CPA-11). Limerick, Ireland.</li></ul>
 
