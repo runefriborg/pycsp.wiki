@@ -2,10 +2,10 @@
 # Process #
 ## @process ##
 <pre>
-Help on function process in module pycsp.parallel.process:<br>
-<br>
-process(func)<br>
-@process decorator for making a function into a CSP Process factory.<br>
+Help on function process in module pycsp.parallel.process:
+
+process(func)
+@process decorator for making a function into a CSP Process factory.
 Each generated CSP process is implemented as a single OS thread.<br>
 <br>
 Usage:<br>
