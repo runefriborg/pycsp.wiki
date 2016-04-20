@@ -4,7 +4,7 @@ It was started in 2006 and is still under active development.
 Bug reports and suggestions for new features are most welcome.
 
 # News #
-2016-04-20
+## 2016-04-20 ##
 
 Released PyCSP v0.9.2 with support for Python 3.x. Download the stable release [here](https://github.com/runefriborg/pycsp/releases).
 
