@@ -11,16 +11,16 @@ One implementation any mix of communication between threads, multiprocesses and 
   * pycsp.greenlets - This uses co-routines instead of OS threads/processes. Greenlets is a simple co-routine implementation and can be downloaded [here](http://pypi.python.org/pypi/greenlet). It provides the possibility to create 100.000 CSP processes in a single CSP network on a single host. This version is optimal for single-core architectures since it provides the fastest communication.
 
 Requirements:
-  * pycsp.parallel - Works with the entire Python 2.x string, but needs the multiprocessing module for supporting OS processes ([multiprocessing](http://docs.python.org/library/multiprocessing.html) module available in Python 2.6+).
+  * pycsp.parallel - Works with the entire Python 2.x and 3.x string, but needs the multiprocessing module for supporting OS processes ([multiprocessing](http://docs.python.org/library/multiprocessing.html) module available in Python 2.6+).
   * pycsp.greenlets - Requires the [greenlet](http://pypi.python.org/pypi/greenlet) module
 
 
 # Installing #
 
 ```
-wget http://pycsp.googlecode.com/files/pycsp-complete-0.9.0.tar.gz
-tar -zxf pycsp-complete-0.9.0.tar.gz
-cd pycsp-0.9.0
+wget https://github.com/runefriborg/pycsp/archive/v0.9.2.tar.gz
+tar -zxf v0.9.2.tar.gz
+cd pycsp-0.9.2
 sudo python setup.py install
 ```
 
@@ -29,7 +29,7 @@ You can now try starting your python interpreter and type `import pycsp.parallel
 ```
 >>> import pycsp.parallel as pycsp
 >>> print pycsp.version
-(0, 9, 0, 'parallel')
+(0, 9, 2, 'parallel')
 >>> pycsp.shutdown()
 >>> quit
 ```
