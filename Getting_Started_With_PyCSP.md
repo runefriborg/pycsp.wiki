@@ -139,4 +139,4 @@ Output:
 
 # More Examples #
 
-For a lot more [examples](http://code.google.com/p/pycsp/source/browse/#svn/trunk/base/examples).
+For a lot more [examples](https://github.com/runefriborg/pycsp/tree/master/examples).
